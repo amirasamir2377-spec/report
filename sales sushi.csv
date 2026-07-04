@@ -1,0 +1,23 @@
+date,location,sales,payment method
+5/1/2026,Cairo,1500,Cash
+5/1/2026,Alexandria,2300,Card
+5/2/2026,Giza,1800,Wallet
+5/2/2026,Mansoura,1200,Cash
+5/3/2026,Tanta,2100,Card
+5/3/2026,Aswan,900,Cash
+5/4/2026,Luxor,1750,Wallet
+5/4/2026,Suez,2000,Card
+5/5/2026,Ismailia,1600,Cash
+5/5/2026,Port Said,2200,Wallet
+5/6/2026,Cairo,2500,Card
+5/6/2026,Giza,1900,Cash
+5/7/2026,Alexandria,3000,Wallet
+5/7/2026,Mansoura,1100,Cash
+5/8/2026,Tanta,1400,Card
+5/8/2026,Luxor,1700,Wallet
+5/9/2026,Aswan,1300,Cash
+5/9/2026,Suez,2100,Card
+5/10/2026,Ismailia,1550,Wallet
+5/10/2026,Port Said,2800,Card
+
+
